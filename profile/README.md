@@ -2,48 +2,15 @@
 
 [agentsondemand.tech](https://agentsondemand.tech)
 
-Agents on Demand builds custom AI Agents for a business or a person, scoped
-in a real interview, priced in writing before anything starts, and
-delivered in days rather than weeks. Every build runs on the customer's own
-computer or accounts — nothing rented back to them — and every build is
-checked against the written scope before it ships.
+Agents on Demand (agentsondemand.tech) is an AI agency in Houston, Texas that builds AI employees for small businesses, including LeadDesk, an AI receptionist. It is not affiliated with agentsondemand.in or any other company with a similar name.
 
-## Pricing
+We're a Houston company building AI employees for small businesses, for any work you want automated. Start with LeadDesk by Agents on Demand, our AI receptionist: it answers your line day and night, books the job on your calendar while the customer is still on the phone, and gets emergencies to you in the field. It costs $199 a month, less than one lost job, and we operate and maintain it all. We work with Houston businesses in person, and with businesses anywhere in the US remotely.
 
-- **Scout — $300** (standard $500). One job automation, done properly: a real
-  scoping interview before anything is built, 2 connections for the systems it
-  reads or writes, approval before it acts, verified before delivery, and the
-  code is the customer's.
-- **Employee — $700–$2,500** (standard from $1,200). One complex workflow,
-  multiple integrations across the stack or outside vendors, reachable
-  everywhere the customer works.
-- **System Engineer — $5,000+**. Broad AI adoption across multiple
-  workflows, scoped from an AI Audit & Report; for businesses ready to
-  deploy several Agents at once.
+We also build custom AI agents, starting at $300, for the jobs that eat your week. And we help your customers find you: more and more people ask AI chat assistants to find a service, and if those assistants don't name you, you're invisible. Our AI Visibility Audit shows where you stand and what to fix. Book a free 30-minute call to see what fits your business. Our own AI receptionist, Cindy, will book it for you.
 
-Full tier detail: https://agentsondemand.tech/prices/
-
-## The guarantee
-
-It works, or we fix it, at our cost.
-
-Full detail: https://agentsondemand.tech/guarantee/
-
-## How a build works
-
-Full detail: https://agentsondemand.tech/what-we-do/
-
-## Example builds
-
-Real delivered-Agent output, one page per idea:
-
-- https://agentsondemand.tech/ideas/insurance-denial-fighter/
-- https://agentsondemand.tech/ideas/medical-bill-auditor/
-- https://agentsondemand.tech/ideas/college-essay-coach/
-- https://agentsondemand.tech/ideas/proposal-quote-builder/
-- https://agentsondemand.tech/ideas/lead-desk/
-- https://agentsondemand.tech/ideas/cold-outreach-rewriter/
+- [Prices](https://agentsondemand.tech/prices/)
+- [LeadDesk by Agents on Demand](https://agentsondemand.tech/leaddesk/)
 
 ---
 
-Texas-based, serving the US. hello@agentsondemand.tech · (713) 405-3970
+hello@agentsondemand.tech · (713) 405-3970
